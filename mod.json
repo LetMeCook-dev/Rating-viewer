@@ -1,0 +1,36 @@
+{
+	"geode": "6.2.0",
+	"gd": {
+		"win": "2.2091",
+		"android": "2.2091",
+		"mac": "2.2091",
+		"ios": "2.2091"
+	},
+	"id": "custom.timely-difficulty",
+	"name": "Daily Difficulty",
+	"version": "v1.0.0",
+	"developer": "Custom",
+	"description": "Shows the difficulty face of the current Daily, Weekly and Event level on their buttons.",
+	"dependencies": {
+		"geode.node-ids": ">=v1.25.1"
+	},
+	"settings": {
+		"show-daily": { "type": "bool", "name": "Show on Daily", "default": true },
+		"show-weekly": { "type": "bool", "name": "Show on Weekly", "default": true },
+		"show-event": { "type": "bool", "name": "Show on Event", "default": true },
+		"show-glow": {
+			"type": "bool",
+			"name": "Show Featured/Epic glow",
+			"description": "Also shows the Featured, Epic, Legendary or Mythic effect behind the face.",
+			"default": true
+		},
+		"size": {
+			"type": "float",
+			"name": "Face size",
+			"default": 1.0,
+			"min": 0.5,
+			"max": 2.0,
+			"control": { "slider-step": 0.05 }
+		}
+	}
+}
